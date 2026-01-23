@@ -1,0 +1,39 @@
+1. get to know the dataframe
+with info() I get the relevant information about the dataframe, the columns, if there are NaN, the dtype
+printed the dataframe to look at it
+printing samples
+
+2. what do I want to analyze here? what are the questions i want to answer? Should I add more columns that could be helpful?
+new column: calculate volume to market cap ratio for each coin
+questions:
+how much of total market cap is held by top 10 vs top 50 vs bottom 200
+pie chart for the coins by market cap
+which coins had the widest intraday moves
+does this correlate with market cap rank or volume
+top 10 gainers/looser last 24h
+is there a correlation between markte cap tiers
+compare coins with high supply vs low supply
+
+3. cleaning the data
+column last updated can be removed, doesnt add value for me
+drop duplicates
+there is one coin that has no high, low, price percentage, for analysis where I need them, I will keep it, for analysis with high/low I will remove it
+checking if the dtypes are the right ones for the analysis I want to do
+symbol name and name consistent? symbol all uppercase, name begins with uppercase then lowercase
+adding the new column
+is low > high?
+is price < 0
+is price change percentage 24h > -100%
+is circulating supply < 0
+
+4. analysis
+pie chart for the coins by market cap
+    sort coins by marketcap
+    distribution is not even, btc taking up over 50%, to get a good representation, I just take the top 5 and display them, the rest I will refer to as others
+    what do I get from this chart:
+        very uneven distribution, 5th largest coin takes only 3.6%, while the top 3 take 73%, last 245 coins take up 19.5%
+how much of total market cap is held by top 10 vs top 50 vs bottom 200?
+    always calculate sum of top 10/50 bottom 200 coins market cap and calculate the percentage
+    what do I get from this barchart:
+        again uneven distribution, even top 10 and top 50 is no big difference, so coins from
+        rank 10-50 almost have no impact anymore

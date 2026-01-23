@@ -1,0 +1,9 @@
+calculate volume to market cap ratio for each coin
+
+how much of total market cap is held by top 10 vs top 50 vs bottom 200
+pie chart for the coins by market cap
+which coins had the widest intraday moves
+does this correlate with market cap rank or volume
+top 10 gainers/looser last 24h
+is there a correlation between markte cap tiers
+compare coins with high supply vs low supply
